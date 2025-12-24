@@ -1,0 +1,41 @@
+    Houve espinhos.
+  </p>
+
+  <p>
+    Mas o príncipe aprendeu a ouvir.<br>
+    E a rosa aprendeu a confiar.
+  </p>
+
+  <blockquote>
+    "Foi o tempo que passaste com tua rosa<br>
+    que a fez tão importante."
+  </blockquote>
+
+  <div class="choice" onclick="go('natal')">▶ Ficar</div>
+</div>
+
+<!-- NATAL -->
+<div class="screen" id="natal">
+  <h2>🎄 Evento Especial — Natal</h2>
+
+  <p>
+    Capítulo desbloqueado: 25 de dezembro<br>
+    Conquista: 1 Ano Cuidando Um do Outro
+  </p>
+
+  <p>
+    Entre luzes de Natal e noites tranquilas,<br>
+    o príncipe escolheu ficar.<br>
+    <strong>E a rosa floresceu.</strong>
+  </p>
+
+  <div class="btn" onclick="go('final')">Continuar</div>
+</div>
+
+<!-- FINAL -->
+<div class="screen" id="final">
+  <h2>🌟 FINAL (CONTINUA)</h2>
+
+  <blockquote>
+    "Tu te tornas eternamente responsável<br>
+    por aquilo que cativas."
